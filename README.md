@@ -1,94 +1,35 @@
-# 📊 Dashboard Comercial com Python e Streamlit
+# 📊 Dashboard Executivo de Análise de Vendas
+> Aplicação interativa de Business Intelligence desenvolvida em Python para acompanhamento de KPIs comerciais, sazonalidade e performance regional.
 
-## 📷 Preview
+🔗 **[Clique aqui para acessar o Dashboard Online](COLE_AQUI_O_LINK_DO_SEU_APP_NO_STREAMLIT)**
 
-![Dashboard](dashboard.png)
+---
 
-Um dashboard interativo desenvolvido para análise de vendas utilizando Python, Streamlit, Pandas e Plotly.
+## 🎯 Objetivo do Projeto
+Transformar dados brutos de vendas em indicadores visuais claros para apoiar gestores na tomada de decisão, permitindo identificar rapidamente os produtos mais rentáveis, regiões de maior demanda e tendências mensais de faturamento.
 
+## ✨ Funcionalidades
+* **KPIs Dinâmicos:** Cálculo automático de Faturamento Total, Ticket Médio, Volume de Itens e Total de Pedidos com formatação monetária brasileira (`R$`).
+* **Filtros em Cascata:** Segmentação interativa por Período (Mês), Categoria e Produto.
+* **Visualizações Interativas:** Gráficos de linha temporal, barras comparativas, ranking de top produtos e distribuição regional.
+* **Tratamento de Estado Vazio:** Validação inteligente que alerta o usuário caso uma combinação de filtros não retorne registros.
 
-\## Sobre o Projeto
+## 🛠️ Tecnologias Utilizadas
+* **Python 3**
+* **Streamlit** (Interface Web e Deploy em Nuvem)
+* **Pandas & NumPy** (Manipulação, agregação e estruturação de dados)
+* **Plotly Express** (Gráficos interativos)
 
-
-
-Dashboard interativo desenvolvido com Python e Streamlit para análise de vendas e acompanhamento de indicadores comerciais.
-
-
-
-\## Funcionalidades
-
-
-
-\- Filtro por Região
-
-\- Faturamento Total
-
-\- Média de Vendas
-
-\- Maior Venda
-
-\- Ranking de Produtos
-
-\- Produto em Destaque
-
-\- Gráfico de Vendas
-
-
-
-\## Tecnologias Utilizadas
-
-
-
-\- Python
-
-\- Pandas
-
-\- Streamlit
-
-
-
-\## Objetivo
-
-
-
-Demonstrar habilidades em análise de dados, Business Intelligence e visualização de indicadores.
-
-
-
-\## Desenvolvido por
-
-
-
-Maristela Aparecida Costa
-
-=======
-# 📊 Dashboard Comercial com Python
-
-## Sobre o Projeto
-
-Dashboard interativo desenvolvido com Python e Streamlit para análise de vendas e acompanhamento de indicadores comerciais.
-
-## Funcionalidades
-
-- Filtro por Região
-- Faturamento Total
-- Média de Vendas
-- Maior Venda
-- Ranking de Produtos
-- Produto em Destaque
-- Gráfico de Vendas
-
-## Tecnologias Utilizadas
-
-- Python
-- Pandas
-- Streamlit
-
-## Objetivo
-
-Demonstrar habilidades em análise de dados, Business Intelligence e visualização de indicadores.
-
-## Desenvolvido por
-
-Maristela Aparecida Costa
->>>>>>> 6f29dd680f5a06ef785723aa7ad08ca765fb4c45
+## 🚀 Como Executar Localmente
+1. Clone este repositório:
+   ```bash
+   git clone https://github.com
+   ```
+2. Instale as dependências:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Inicie a aplicação:
+   ```bash
+   streamlit run app.py
+   ```
